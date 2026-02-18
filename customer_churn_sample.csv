@@ -1,0 +1,51 @@
+CustomerID,Gender,Tenure,MonthlyCharges,Contract,SubscriptionType,Churn
+1,Male,1,29,Month-to-month,Basic,Yes
+2,Female,2,35,One year,Standard,No
+3,Male,3,40,Two year,Premium,No
+4,Female,4,55,Month-to-month,Basic,Yes
+5,Male,5,60,One year,Premium,No
+6,Female,6,65,Month-to-month,Basic,Yes
+7,Male,7,70,One year,Standard,No
+8,Female,8,75,Two year,Premium,No
+9,Male,9,80,Month-to-month,Basic,No
+10,Female,10,85,One year,Premium,No
+11,Male,1,30,Month-to-month,Basic,Yes
+12,Female,2,36,One year,Standard,No
+13,Male,3,42,Two year,Premium,No
+14,Female,4,58,Month-to-month,Basic,Yes
+15,Male,5,62,One year,Premium,No
+16,Female,6,67,Month-to-month,Basic,Yes
+17,Male,7,72,One year,Standard,No
+18,Female,8,78,Two year,Premium,No
+19,Male,9,82,Month-to-month,Basic,No
+20,Female,10,88,One year,Premium,No
+21,Male,1,28,Month-to-month,Basic,Yes
+22,Female,2,34,One year,Standard,No
+23,Male,3,39,Two year,Premium,No
+24,Female,4,54,Month-to-month,Basic,Yes
+25,Male,5,61,One year,Premium,No
+26,Female,6,66,Month-to-month,Basic,Yes
+27,Male,7,71,One year,Standard,No
+28,Female,8,76,Two year,Premium,No
+29,Male,9,81,Month-to-month,Basic,No
+30,Female,10,86,One year,Premium,No
+31,Male,1,31,Month-to-month,Basic,Yes
+32,Female,2,37,One year,Standard,No
+33,Male,3,43,Two year,Premium,No
+34,Female,4,57,Month-to-month,Basic,Yes
+35,Male,5,63,One year,Premium,No
+36,Female,6,68,Month-to-month,Basic,Yes
+37,Male,7,73,One year,Standard,No
+38,Female,8,79,Two year,Premium,No
+39,Male,9,83,Month-to-month,Basic,No
+40,Female,10,89,One year,Premium,No
+41,Male,1,27,Month-to-month,Basic,Yes
+42,Female,2,33,One year,Standard,No
+43,Male,3,38,Two year,Premium,No
+44,Female,4,53,Month-to-month,Basic,Yes
+45,Male,5,59,One year,Premium,No
+46,Female,6,64,Month-to-month,Basic,Yes
+47,Male,7,69,One year,Standard,No
+48,Female,8,74,Two year,Premium,No
+49,Male,9,84,Month-to-month,Basic,No
+50,Female,10,90,One year,Premium,No
